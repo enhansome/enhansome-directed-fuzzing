@@ -328,7 +328,7 @@
             "open_issues": 3,
             "owner": "zjuchenyuan",
             "repo": "gfuzz",
-            "stars": 27,
+            "stars": 28,
             "topics": []
           },
           "first_seen": "2026-08-28T18:50:02.983Z"
@@ -853,7 +853,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T15:41:10.182Z",
+    "last_updated": "2026-11-29T15:42:29.363Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome directed fuzzing research papers",
